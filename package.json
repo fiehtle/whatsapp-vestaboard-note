@@ -19,6 +19,14 @@
     "@vercel/oidc": "3.8.10",
     "@vercel/queue": "0.8.0"
   },
+  "overrides": {
+    "@vercel/queue": {
+      "minimatch": "11.0.10"
+    },
+    "@vercel/cli-config": {
+      "zod": "4.6.7"
+    }
+  },
   "description": "Self-hosted WhatsApp text and voice notes for a physical Vestaboard Note",
   "license": "MIT"
 }
